@@ -1,0 +1,14 @@
+duckdb
+numpy
+pandas
+scipy
+scikit-learn
+causal-learn
+pgmpy
+pytest
+
+
+import ibis
+
+# 1. Spin up the local engine
+con = ibis.duckdb.connect()

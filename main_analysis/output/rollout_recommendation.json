@@ -1,0 +1,25 @@
+{
+  "conversion": {
+    "control": 0.6351888667992047,
+    "variant": 0.7706237424547284,
+    "lift_pp": 13.54348756555237,
+    "ci_low_pp": 9.583648737564973,
+    "ci_high_pp": 17.503326393539766,
+    "p_value": 3.488594974408718e-11
+  },
+  "revenue_per_buyer_diff": {
+    "observed_diff": -20.64834252687581,
+    "ci_low": -27.095571235142195,
+    "ci_high": -14.287512791792812,
+    "rel_change": -0.20383453330542742
+  },
+  "srm": {
+    "chi_square": 0.072,
+    "p_value": 0.788446734264471
+  },
+  "mde": {
+    "mde_pp": 6.027903999284216,
+    "mde_relative_to_control": 0.09489939629546043
+  },
+  "recommendation": "Ship \u2014 conversion gain is significant; accept the lower spend-per-buyer as a monitored trade-off and run a follow-up on price/value."
+}

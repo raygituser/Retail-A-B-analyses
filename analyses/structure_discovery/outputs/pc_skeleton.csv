@@ -1,0 +1,8 @@
+dimension,category,pc_edges
+overall,all,"click-cart, cart-purchase"
+popularity,niche,"click-cart, cart-purchase"
+popularity,medium,"click-cart, cart-purchase"
+popularity,popular,"click-cart, cart-purchase"
+price,cheap,"click-cart, cart-purchase"
+price,mid,"click-cart, cart-purchase"
+price,expensive,"click-cart, cart-purchase"

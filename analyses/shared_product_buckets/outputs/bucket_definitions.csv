@@ -1,0 +1,7 @@
+dimension,bucket,n_products,min_score,max_score,basis
+popularity,medium,176,28.0,32.0,control_impressions
+popularity,niche,183,16.0,27.0,control_impressions
+popularity,popular,141,33.0,44.0,control_impressions
+price,cheap,167,5.03,47.35,control_median_purchase_price
+price,expensive,167,73.76,119.6,control_median_purchase_price
+price,mid,166,47.37,73.66,control_median_purchase_price

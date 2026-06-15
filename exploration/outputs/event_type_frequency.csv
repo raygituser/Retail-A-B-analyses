@@ -1,0 +1,9 @@
+experiment_group,event_type,events,share_within_arm
+control,add_to_cart,1250,0.08316146630297386
+control,click,3019,0.20085157341494245
+control,impression,9744,0.6482602621249418
+control,purchase,1018,0.06772669815714191
+variant,add_to_cart,1509,0.10080833723027591
+variant,click,3789,0.2531231211169751
+variant,impression,8171,0.5458614469904469
+variant,purchase,1500,0.10020709466230208
